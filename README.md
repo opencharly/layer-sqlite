@@ -45,7 +45,7 @@ non-functional binary fails the check.
 - `charly.yml` — the `sqlite:` candy entity (the
   `distro.{arch,fedora}:` package sections and the `check:` probes) and the
   embedded `sqlite-skill:` skill entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
